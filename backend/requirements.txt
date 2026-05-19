@@ -1,0 +1,31 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# LangChain ecosystem
+langchain==0.3.3
+langchain-openai==0.2.3
+langchain-community==0.3.2
+langchain-chroma==0.1.4
+
+# OpenAI
+openai==1.51.2
+tiktoken==0.8.0
+
+# Vector store
+chromadb==0.5.15
+
+# Document loaders / ingest
+unstructured[md]==0.15.13
+PyGithub==2.4.0
+beautifulsoup4==4.12.3
+
+# Code validation guardrails
+esprima==4.0.1   # JS AST parsing
+
+# Utilities
+python-multipart==0.0.12
+httpx==0.27.2
+aiofiles==24.1.0
+python-dotenv==1.0.1
